@@ -3,6 +3,10 @@
 //
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+//
+// The entry line itself is fixed text: 153 characters, one line, no trailing
+// newline. Nothing is random and nothing is read from the environment, so
+// every run writes exactly the same bytes.
 
 import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
